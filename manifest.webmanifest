@@ -1,0 +1,1 @@
+{"background_color": "#f4f6f8", "description": "Presupuestos en 2 minutos para oficios y freelancers.", "display": "standalone", "icons": [{"purpose": "any", "sizes": "any", "src": "icon.svg", "type": "image/svg+xml"}], "lang": "es", "name": "PonPrecio", "short_name": "PonPrecio", "start_url": "./index.html", "theme_color": "#0f766e"}
